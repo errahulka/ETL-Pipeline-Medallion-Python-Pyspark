@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+venv/
+pyspark-env/
+
+# Spark output (never commit generated data)
+silver/
+gold/
+logs/
+spark-warehouse/
+
+# OS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/

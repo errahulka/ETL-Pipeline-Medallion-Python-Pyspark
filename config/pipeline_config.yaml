@@ -1,0 +1,21 @@
+
+---
+
+### 📄 `config/pipeline_config.yaml`
+
+```yaml
+paths:
+  bronze: bronze
+  silver_clean: silver/students_clean
+  silver_rejects: silver/students_rejects
+  gold: gold/students_report
+
+business_rules:
+  pass_marks: 75
+  min_marks: 0
+  max_marks: 100
+
+deduplication:
+  hash_columns:
+    - Name
+    - City
